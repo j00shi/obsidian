@@ -6,11 +6,11 @@
     "emojiStyle": "twemoji",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "💿",
+      "🧼",
       "🗓",
       "🌸",
-      "🏷",
-      "💡",
-      "🤓"
+      "🏷"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -67,7 +67,9 @@
   "Remind-me.base": "🔔",
   "Idea.base": "💡",
   "Homework.base": "🤓",
-  "Missing Tags.base": "🏷",
   "Anime Tierlist.base": "🌸",
-  "Wrong Date.base": "🗓"
+  "Task Linting": "🧼",
+  "Task Linting/Media Missing Tag.base": "💿",
+  "Task Linting/Missing Tags.base": "🏷",
+  "Task Linting/Wrong Date.base": "🗓"
 }
